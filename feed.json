@@ -1,0 +1,14 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "もぐもぐとえんぴつ",
+    "description": "",
+    "home_page_url": "https://mogumogu-to-enpitsu.github.io/mogumogu-to-enpitsu-site",
+    "feed_url": "https://mogumogu-to-enpitsu.github.io/mogumogu-to-enpitsu-site/feed.json",
+    "user_comment": "",
+    "icon": "https://mogumogu-to-enpitsu.github.io/mogumogu-to-enpitsu-site/media/website/onigiritoLu-noQian-BiChi-ipurasuJi-Hao-2.png",
+    "author": {
+        "name": "もぐもぐとえんぴつ"
+    },
+    "items": [
+    ]
+}
